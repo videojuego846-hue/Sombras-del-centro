@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sombras del Centro | Videojuego Pixel Art</title>
+  <meta name="description" content="Página web responsive para el videojuego Sombras del Centro, aventura 2D Pixel Art inspirada en Bogotá.">
+  <link rel="preconnect" href="https://static.wixstatic.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="scanlines"></div>
+
+  <header class="game-header" id="inicio">
+    <nav class="game-menu container" aria-label="Menú principal del videojuego">
+      <a href="#descargar" class="game-nav-btn nav-descargar">
+        <span class="btn-icon">⬇</span>
+        <span>DESCARGAR</span>
+      </a>
+
+      <a href="#inicio" class="game-nav-btn nav-inicio active" aria-current="page">
+        <span class="corner corner-left"></span>
+        <span>INICIO</span>
+        <span class="corner corner-right"></span>
+      </a>
+
+      <a href="#personajes" class="game-nav-btn nav-personajes">
+        <span>PERSONAJES</span>
+        <span class="btn-icon">★</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-glow">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Aventura 2D Pixel Art</span>
+          <h1>BIENVENIDO A<br><strong>¡JUEGALO YA!</strong></h1>
+          <p>
+            Recorre Bogotá con Pedro, supera enemigos, recolecta monedas y descubre los misterios ocultos de los lugares más emblemáticos del centro de la ciudad.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#descargar" class="btn btn-primary">▶ Descargar juego</a>
+            <a href="https://www.youtube.com/watch?v=sgUDkSGDb4g" target="_blank" rel="noopener" class="btn btn-secondary">Ver trailer</a>
+          </div>
+
+          <div class="player-hud" aria-label="Información del videojuego">
+            <div><span>Género</span><strong>Plataformas</strong></div>
+            <div><span>Estilo</span><strong>Pixel Art</strong></div>
+            <div><span>Modo</span><strong>PC</strong></div>
+          </div>
+        </div>
+
+        <div class="game-preview" aria-label="Vista previa animada del videojuego">
+          <img class="logo-game" src="https://static.wixstatic.com/media/3ec445_1d96a9cb1cf74ed29662f92cb71aab15~mv2.png/v1/fill/w_718%2Ch_404%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/3ec445_1d96a9cb1cf74ed29662f92cb71aab15~mv2.png" alt="Logo Sombras del Centro">
+          <span class="cloud cloud-1"></span>
+          <span class="cloud cloud-2"></span>
+          <img class="hero-character pedro-run" src="https://static.wixstatic.com/media/3ec445_d96cc6c200d643599e67aa77c63427b8~mv2.png/v1/fill/w_224%2Ch_298%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Personaje_edited.png" alt="Pedro personaje principal">
+          <img class="hero-character enemy-run" src="https://static.wixstatic.com/media/3ec445_80dcfb5db40a49be93d84722e73756c3~mv2.png/v1/crop/x_0%2Cy_118%2Cw_393%2Ch_450/fill/w_214%2Ch_244%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/enemigo_edited.png" alt="Defensor del museo">
+          <img class="hero-character balloon-float" src="https://static.wixstatic.com/media/3ec445_4f8a2e2e75da48ddb65b33a05beeed5c~mv2.png/v1/fill/w_224%2Ch_293%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Se%C3%B1or%20globos_edited.png" alt="Señor de los globos">
+          <img class="coin coin-1" src="https://static.wixstatic.com/media/3ec445_2a53ac80e95d41428fc6705c4201b445~mv2.png/v1/fill/w_254%2Ch_254%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/moneda%20%281%29_edited.png" alt="Moneda">
+          <img class="heart" src="https://static.wixstatic.com/media/3ec445_d790aeffcee34e27851d21fd86a9c5a6~mv2.png/v1/fill/w_195%2Ch_180%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/vidas_edited.png" alt="Vida">
+          <div class="ground"></div>
+          <div class="preview-hud">
+            <span>🪙 MONEDAS: 06</span>
+            <span>❤️ VIDAS: 03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section" id="gameplay">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-label">Gameplay</span>
+          <h2>Descripción del videojuego</h2>
+        </div>
+
+        <div class="split-card">
+          <div class="image-frame">
+            <img src="https://static.wixstatic.com/media/3ec445_87c5c275e906455bb27848c6f0862a21~mv2.png/v1/fill/w_484%2Ch_216%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_87c5c275e906455bb27848c6f0862a21~mv2.png" alt="Gameplay de Sombras del Centro">
+          </div>
+          <div class="text-card">
+            <h3>Una aventura por Bogotá</h3>
+            <p>
+              En <strong>Sombras del Centro</strong>, el jugador controla a un carismático personaje inspirado en elementos tradicionales de Colombia, quien se embarca en una aventura de plataformas, historia y acción en 2D Pixel Art.
+            </p>
+            <p>
+              Su objetivo principal es superar diferentes niveles para avanzar en las narrativas de Bogotá, visitando lugares emblemáticos y muy conocidos de la capital.
+            </p>
+            <div class="mini-tags">
+              <span>Historia</span><span>Acción</span><span>Aventura</span><span>Pixel Art</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mechanics-grid">
+          <article class="mechanic-card">
+            <span class="key">←</span><span class="key">→</span>
+            <h3>Movimiento</h3>
+            <p>El jugador puede desplazarse hacia la izquierda y derecha para recorrer cada mapa.</p>
+          </article>
+          <article class="mechanic-card">
+            <span class="key key-wide">ESPACIO</span>
+            <h3>Salto</h3>
+            <p>El salto permite esquivar trampas, superar obstáculos y aplastar enemigos.</p>
+          </article>
+          <article class="mechanic-card">
+            <img src="https://static.wixstatic.com/media/3ec445_2a53ac80e95d41428fc6705c4201b445~mv2.png/v1/fill/w_254%2Ch_254%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/moneda%20%281%29_edited.png" alt="Moneda" class="mini-icon spin">
+            <h3>Recolección</h3>
+            <p>Recolecta monedas y vidas para sumar puntos y continuar la aventura.</p>
+          </article>
+        </div>
+
+        <div class="instructions-card">
+          <img src="https://static.wixstatic.com/media/3ec445_a426b9cac6144f3e85a23b5a02704cdf~mv2.png/v1/fill/w_384%2Ch_202%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/3ec445_a426b9cac6144f3e85a23b5a02704cdf~mv2.png" alt="Instrucciones del juego">
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-panel" id="personajes">
+      <div class="container">
+        <div class="section-title-wrap center">
+          <span class="section-label">Personajes</span>
+          <h2>Conoce a los protagonistas, aliados y obstáculos</h2>
+          <p>Incluye los personajes principales y los personajes del nivel de Monserrate: Paloma, Roca mágica y El anciano. Todos permanecen quietos y solo se acercan al jugador cuando pasa el mouse sobre ellos.</p>
+          <div class="character-alert">Nuevos incluidos: Paloma · Roca mágica · El anciano</div>
+        </div>
+
+        <div class="character-grid">
+          <article class="character-card">
+            <div class="character-stage">
+              <img class="idle-hop" src="https://static.wixstatic.com/media/3ec445_d96cc6c200d643599e67aa77c63427b8~mv2.png/v1/fill/w_224%2Ch_298%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Personaje_edited.png" alt="Pedro">
+            </div>
+            <span class="role-tag">Jugador principal</span>
+            <h3>Pedro</h3>
+            <p>Es el personaje principal del juego, un joven intrépido que recorre las calles místicas y lugares emblemáticos del centro de Bogotá para descubrir los misterios ocultos entre las sombras.</p>
+          </article>
+
+          <article class="character-card featured">
+            <div class="character-stage">
+              <img class="float-soft" src="https://static.wixstatic.com/media/3ec445_4f8a2e2e75da48ddb65b33a05beeed5c~mv2.png/v1/fill/w_224%2Ch_293%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Se%C3%B1or%20globos_edited.png" alt="Señor de los globos">
+            </div>
+            <span class="role-tag">Aliado / guía</span>
+            <h3>Señor de los globos</h3>
+            <p>Un señor sabio y astuto que te da consejos para avanzar en esta aventura.</p>
+          </article>
+
+          <article class="character-card">
+            <div class="character-stage">
+              <img class="patrol-small" src="https://static.wixstatic.com/media/3ec445_80dcfb5db40a49be93d84722e73756c3~mv2.png/v1/crop/x_0%2Cy_118%2Cw_393%2Ch_450/fill/w_214%2Ch_244%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/enemigo_edited.png" alt="Defensor del museo">
+            </div>
+            <span class="role-tag">Enemigo</span>
+            <h3>Defensor del museo</h3>
+            <p>Un guerrero antiguo invocado en el Museo del Oro para proteger sus tesoros. Al verte, lanzará su lanza.</p>
+          </article>
+
+          <article class="character-card">
+            <div class="character-stage">
+              <img class="wide-asset" src="imagenes/paloma.png" alt="paloma">
+            </div>
+            <span class="role-tag">Obstáculo volador</span>
+            <h3>Paloma</h3>
+            <p>El obstáculo volador por excelencia de Bogotá. Adorna los escenarios de la ciudad, pero Pedro debe calcular bien sus saltos para evitar chocar con ellas y perder vidas.</p>
+          </article>
+
+          <article class="character-card">
+            <div class="character-stage">
+              <img class="compact-asset" src="imagenes/roca.png" alt="roca mágica">
+            </div>
+            <span class="role-tag">Obstáculo mágico</span>
+            <h3>Roca mágica</h3>
+            <p>Una roca antigua mágica que cobró vida por la magia del lugar. Al detectar la presencia de Pedro, se lanzará a gran velocidad para embestirlo, quitarle el paso e intentar derribarlo de las plataformas.</p>
+          </article>
+
+          <article class="character-card featured">
+            <div class="character-stage">
+              <img class="tall-asset" src="imagenes/anciano.png" alt="el anciano">
+            </div>
+            <span class="role-tag">Sabio de Monserrate</span>
+            <h3>El anciano</h3>
+            <p>Un sabio personaje que aparece al final del nivel. Su rol es recibir a Pedro tras superar los peligros de la montaña para contarle la historia, los mitos y los secretos ocultos de Monserrate.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="objetos">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-label">Objetos</span>
+          <h2>Recolecta para sobrevivir</h2>
+        </div>
+
+        <div class="objects-grid">
+          <article class="object-card">
+            <img class="spin" src="https://static.wixstatic.com/media/3ec445_2a53ac80e95d41428fc6705c4201b445~mv2.png/v1/fill/w_254%2Ch_254%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/moneda%20%281%29_edited.png" alt="Monedas">
+            <div>
+              <h3>Monedas</h3>
+              <p>Monedas que encontrarás a lo largo del recorrido. Al obtenerlas sumarás puntos. Úsalas para avanzar en esta aventura.</p>
+            </div>
+          </article>
+          <article class="object-card">
+            <img class="pulse" src="https://static.wixstatic.com/media/3ec445_d790aeffcee34e27851d21fd86a9c5a6~mv2.png/v1/fill/w_195%2Ch_180%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/vidas_edited.png" alt="Vidas">
+            <div>
+              <h3>Vidas</h3>
+              <p>Son esenciales cuando estás en aprietos y tienes pocas vidas. Tómalas para recuperarte y seguir con la aventura.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story-section" id="historia">
+      <div class="container">
+        <div class="section-title-wrap center">
+          <span class="section-label">Historia</span>
+          <h2>Una ruta entre leyendas, cultura y misterio</h2>
+        </div>
+
+        <div class="story-card">
+          <div class="story-gallery">
+            <img src="https://static.wixstatic.com/media/3ec445_af6140f64909435ebc10da3fa762e2d0~mv2.png/v1/fill/w_385%2Ch_223%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_af6140f64909435ebc10da3fa762e2d0~mv2.png" alt="Historia Monserrate">
+            <img src="https://static.wixstatic.com/media/3ec445_f656c73ecf5e4c349224007ea5ada289~mv2.png/v1/fill/w_457%2Ch_212%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_f656c73ecf5e4c349224007ea5ada289~mv2.png" alt="Diálogo Museo del Oro">
+            <img src="https://static.wixstatic.com/media/3ec445_dab995f246af467888af35bad16c934d~mv2.png/v1/fill/w_488%2Ch_274%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_dab995f246af467888af35bad16c934d~mv2.png" alt="Historia Monserrate interior">
+          </div>
+
+          <div class="story-text">
+            <p>
+              En <strong>Sombras del Centro</strong>, seguimos los pasos de Pedro, un aventurero colombiano decidido a recorrer los rincones más populares y emblemáticos de Bogotá.
+            </p>
+            <p>
+              A lo largo de su travesía, se adentrará en diversos escenarios de la capital, donde descubrirá la riqueza cultural de la ciudad y se encontrará con personajes y enemigos únicos que custodian los secretos de cada zona.
+            </p>
+            <p>
+              Cada lugar tiene una historia diferente que Pedro debe averiguar para revelar los misterios de la ciudad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="escenarios">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-label">Escenarios</span>
+          <h2>Lugares emblemáticos</h2>
+        </div>
+
+        <div class="scenario-grid">
+          <article class="scenario-card">
+            <img src="https://static.wixstatic.com/media/3ec445_5236febedfbf461fa9d2ec7503d3f6d1~mv2.png/v1/fill/w_397%2Ch_258%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/3ec445_5236febedfbf461fa9d2ec7503d3f6d1~mv2.png" alt="Plaza Bolívar">
+            <h3>Plaza Bolívar</h3>
+            <p>El corazón de la ciudad donde empieza la aventura, aprendiendo a jugar y dominando los controles básicos.</p>
+          </article>
+          <article class="scenario-card">
+            <img src="https://static.wixstatic.com/media/3ec445_4cb1ad2a22da471e9b1bcb9248be1831~mv2.jpeg/v1/fill/w_293%2Ch_186%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_4cb1ad2a22da471e9b1bcb9248be1831~mv2.jpeg" alt="Museo del Oro">
+            <h3>Museo del Oro</h3>
+            <p>Un lugar místico custodiado por guardianes que defienden su oro. Pedro debe superar los peligros para descubrir su historia oculta.</p>
+          </article>
+          <article class="scenario-card">
+            <img src="https://static.wixstatic.com/media/3ec445_699194584ce74a33885265b3191c5941~mv2.png/v1/fill/w_342%2Ch_197%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ec445_699194584ce74a33885265b3191c5941~mv2.png" alt="Monserrate">
+            <h3>Monserrate</h3>
+            <p>Un imponente cerro donde Pedro debe subir y esquivar obstáculos como palomas y rocas místicas para llegar a la cima.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="descargar">
+      <div class="container">
+        <div class="download-card">
+          <div>
+            <span class="badge">Exclusivo para PC / Ordenadores</span>
+            <h2>¡DESCARGAR SOMBRAS DEL CENTRO!</h2>
+            <p>Descarga el archivo del juego, extráelo en tu computador y abre el ejecutable de Unity para iniciar la aventura.</p>
+            <div class="hero-buttons">
+              <a class="btn btn-primary" href="https://011507ba-5f04-48f5-8308-f8476da207b7.filesusr.com/archives/3ec445_eeaa86ad08b64d619b6c095ab87deafa.zip?dn=Sombras+Del+Centro.zip">Descargar</a>
+              <a class="btn btn-secondary" href="#como-descargar">Cómo se descarga</a>
+            </div>
+          </div>
+          <img src="https://static.wixstatic.com/media/3ec445_1ec0d03ff03d4a0bbc2108ecc2210d08~mv2.png/v1/fill/w_720%2Ch_404%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/3ec445_1ec0d03ff03d4a0bbc2108ecc2210d08~mv2.png" alt="Portada del videojuego Sombras del Centro">
+        </div>
+
+        <div class="steps" id="como-descargar">
+          <article><strong>01</strong><h3>Crea una carpeta</h3><p>Crea una nueva carpeta en tu escritorio y asígnale el nombre <b>Sombras del Centro</b>.</p></article>
+          <article><strong>02</strong><h3>Descarga el ZIP</h3><p>Haz clic en descargar y guarda el archivo .zip dentro de la carpeta creada.</p></article>
+          <article><strong>03</strong><h3>Extrae el archivo</h3><p>Haz clic derecho sobre el archivo y selecciona <b>Extraer todo</b> o usa WinRAR.</p></article>
+          <article><strong>04</strong><h3>Abre el juego</h3><p>Entra a la carpeta extraída y abre el ejecutable de Unity llamado videojuego.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section credits-section">
+      <div class="container">
+        <div class="section-title-wrap center">
+          <span class="section-label">Créditos del proyecto</span>
+          <h2>Equipo de desarrollo</h2>
+        </div>
+
+        <div class="credits-grid">
+          <article class="credit-card">
+            <h3>María Angélica González</h3>
+            <h4>Diseño y desarrollo de la base inicial del juego</h4>
+            <p><strong>Fase 1:</strong> Conceptualización de elementos, creación de personajes, escenarios y enemigos principales.</p>
+            <p><strong>Fase 2:</strong> Desarrollo del sistema mecánico fundamental, movimiento del personaje, recolección de objetos, botones e interfaces interactivas.</p>
+            <p><strong>Fase 3:</strong> Pruebas e interacciones iniciales con NPCs para permitir la progresión fluida dentro de la aventura.</p>
+          </article>
+          <article class="credit-card">
+            <h3>Juan David Pineda Palacios</h3>
+            <h4>Programación en C# y desarrollo funcional</h4>
+            <p><strong>Fase 1:</strong> Configuración de escenas, cámaras, niveles, animaciones, IA de enemigos y HUD de vidas y monedas.</p>
+            <p><strong>Fase 2:</strong> Progresión entre niveles, cinemáticas, música, SFX, pantalla de Game Over y sistema de reintentos.</p>
+            <p><strong>Fase 3:</strong> Testeo del manejo del personaje e implementación de interacciones con NPCs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Sombras del Centro</p>
+      <p>Fase 4 - Sitio Web Interactivo del Proyecto</p>
+      <p>Universidad Abierta y a Distancia</p>
+      <p>Juan David Pineda Palacios & María Angélica González</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="go-top" aria-label="Volver arriba" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">↑</a>
+</body>
+</html>
